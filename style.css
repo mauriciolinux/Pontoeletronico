@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f0f0, #dcdcdc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.clock-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.clock {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.date {
+  font-size: 1.2rem;
+  color: #444;
+  margin-top: 5px;
+}
+
+.sync-status {
+  font-size: 0.9rem;
+  color: orange;
+  margin-top: 5px;
+}
+
+.sync-status.sincronizado {
+  color: green;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+button {
+  padding: 20px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s;
+  color: #fff;
+  min-width: 100px;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.facial {
+  background: #007bff;
+}
+
+.senha {
+  background: #28a745;
+}
+
+.cartao {
+  background: #ff9800;
+}
+
+/* Tela de senha */
+.senha-container {
+  text-align: center;
+}
+
+#senhaInput {
+  padding: 12px;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  margin-bottom: 20px;
+  width: 180px;
+  text-align: center;
+  letter-spacing: 5px;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(3,70px);
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.teclado button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  background: #070707;
+  color: #fff;
+}
+
+.teclado button:hover {
+  background: #666;
+}
+
+.senha-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.senha-buttons button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+.senha-buttons button:first-child {
+  background: #28a745;
+}
+
+.senha-buttons .cancelar {
+  background: #dc3545;
+}
+
+@media (max-width: 600px) {
+  .clock {
+    font-size: 2rem;
+  }
+  button {
+    font-size: 1rem;
+    padding: 15px 20px;
+    min-width: 150px;
+  }
+}

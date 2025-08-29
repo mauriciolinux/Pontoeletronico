@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartão Ponto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nomeapp">Cartao Ponto</div>
+  <div class="clock-container">
+    <div class="clock" id="clock">00:00:00</div>
+    <div class="date" id="date">--/--/----</div>
+    <div class="sync-status" id="syncStatus">Sincronizando...</div>
+  </div>
+
+  <div class="buttons" id="mainButtons">
+    <button class="facial"> Reconhecimento Facial</button>
+    <button class="senha" onclick="abrirSenha()"> Digitar Senha</button>
+    <button class="cartao"> Cartão / TAG</button>
+  </div>
+
+  <!-- Tela de senha -->
+  <div class="senha-container" id="senhaContainer" style="display: none;">
+    <h2>Digite sua senha</h2>
+    <input type="password" id="senhaInput" readonly>
+
+    <div class="teclado">
+      <button onclick="digitar(1)">1</button>
+      <button onclick="digitar(2)">2</button>
+      <button onclick="digitar(3)">3</button>
+      <button onclick="digitar(4)">4</button>
+      <button onclick="digitar(5)">5</button>
+      <button onclick="digitar(6)">6</button>
+      <button onclick="digitar(7)">7</button>
+      <button onclick="digitar(8)">8</button>
+      <button onclick="digitar(9)">9</button>
+      <button onclick="apagar()">⌫</button>
+      <button onclick="digitar(0)">0</button>
+      <button onclick="toggleSenha()">👁</button>
+    </div>
+
+    <div class="senha-buttons">
+      <button onclick="confirmarSenha()">Confirmar</button>
+      <button class="cancelar" onclick="fecharSenha()">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
